@@ -222,3 +222,10 @@ git push -u origin main
   <br>
   <sub>Classic hand-drawn growth curve for Pixel2Motion GitHub stars.</sub>
 </p>
+
+
+## 🔒 Security
+Review config carefully before applying to production.
+Hardening is your own responsibility.
+## 📄 License
+MIT
